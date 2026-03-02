@@ -1,0 +1,34 @@
+{
+  "name": "photon-core",
+  "version": "0.1.0",
+  "description": "A cross-platform library for networking, RTSP streaming, and message handling",
+  "type": "module",
+  "main": "./dist/node/index.js",
+  "exports": {
+    "./node": "./dist/node/index.js",
+    "./web": "./dist/web/index.js",
+    "./shared": "./dist/shared/index.js"
+  },
+  "types": "./dist",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "build:watch": "tsc -p tsconfig.build.json --watch",
+    "dev": "tsc -p tsconfig.build.json --watch"
+  },
+  "keywords": [
+    "electron",
+    "websocket",
+    "udp",
+    "rtsp",
+    "networking",
+    "isomorphic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
